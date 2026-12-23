@@ -1,32 +1,18 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=MOTION%20SENSOR&fontSize=55&fontColor=00ff9c&animation=fadeIn&desc=Diam%20itu%20aman.%20Bergerak%20itu%20ketahuan.&descAlignY=68" width="100%" alt="Motion Sensor"/>
+# 📡 MOTION SENSOR
 
-![Arduino](https://img.shields.io/badge/Arduino-Uno-00979D?style=for-the-badge&logo=arduino&logoColor=white)
-![Sensor](https://img.shields.io/badge/Sensor-PIR_HC--SR501-ff4757?style=for-the-badge)
-![Language](https://img.shields.io/badge/C%2B%2B-Arduino-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+**Diam itu aman. Bergerak itu ketahuan.**
 
-**Penjaga kecil yang mendeteksi gerakan, lalu memberi peringatan lewat cahaya dan suara.**
+<img src="motion-sensor.gif" width="100%" alt="Animasi sensor mendeteksi orang berjalan">
 
-</div>
+`Arduino Uno` · `PIR HC-SR501` · `LED` · `Buzzer`
 
-<div align="center">
-
-<img src="assets/motion-sensor.svg" width="100%" alt="Animasi sensor mendeteksi orang berjalan"/>
+[Cara Kerja](#-cara-kerja) • [Komponen](#-komponen) • [Rangkaian](#-rangkaian) • [Troubleshooting](#-troubleshooting)
 
 </div>
 
 ---
-
-```text
-        . - ~ ~ ~ - .
-    . '    .  -  .    ' .          STATUS  : SIAGA
-   /    /    . .    \    \         SENSOR  : PIR
-  |    |    ( ◉ )----|--● |        TARGET  : TERDETEKSI
-   \    \    ' '    /    /         ALARM   : AKTIF
-    ' .    '  -  '    . '
-        ' - . _ . - '
-```
 
 ## 🧠 Cara Kerja
 
@@ -95,7 +81,5 @@ flowchart LR
 <div align="center">
 
 **Suka project ini? Beri ⭐ di repository-nya!**
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" width="100%" alt=""/>
 
 </div>
