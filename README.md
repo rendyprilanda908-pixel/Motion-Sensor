@@ -8,11 +8,6 @@
 
 **Penjaga kecil yang mendeteksi gerakan, lalu memberi peringatan lewat cahaya dan suara.**
 
-[Cara Kerja](#-cara-kerja) •
-[Komponen](#-komponen) •
-[Rangkaian](#-rangkaian) •
-[Troubleshooting](#-troubleshooting)
-
 </div>
 
 <div align="center">
